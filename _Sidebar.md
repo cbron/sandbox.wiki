@@ -1,8 +1,8 @@
 <ul>
   <li>Home
     <ul>
-      <li>[SubPage-1](SubPage-1)</li>
-      <li>[SubPage-2](SubPage-1)</li>
+      <li><a href="https://github.com/cbron/sandbox/wiki/SubPage-1">Subpage1</a></li>
+      <li><a href="https://github.com/cbron/sandbox/wiki/SubPage-2">Subpage2</a></li>
     </ul>
   </li>
 </ul>
